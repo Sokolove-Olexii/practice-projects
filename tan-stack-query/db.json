@@ -1,0 +1,30 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Разобраться с useQuery",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Поднять локальный сервер",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Написать useMutation",
+      "completed": false
+    },
+    {
+      "title": "fix",
+      "completed": false,
+      "id": "yR09p5mTyiI"
+    },
+    {
+      "title": "start",
+      "completed": false,
+      "id": "vFFZshbu75A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
